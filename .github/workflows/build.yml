@@ -12,7 +12,7 @@ permissions:
 jobs:
   macos:
     name: Mac app
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     timeout-minutes: 60
     steps:
       - name: Get the repository
